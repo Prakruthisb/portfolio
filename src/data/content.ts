@@ -60,6 +60,7 @@ export const projects: Project[] = [
     body:
       'An AI-powered virtual portfolio analyzer combining financial analytics with RAG-based document retrieval. Published in International Journal for Multidisciplinary Research (IJFMR), Volume 8, Issue 6, 2026.',
     links: [
+      { label: 'Live Demo', href: 'https://ai-powered-virtual-portfolio-analyzer-with-rag.streamlit.app/', primary: true },
       { label: 'Read Research Paper', href: 'papers/research_paper.pdf', primary: true },
       { label: 'View code', href: 'https://github.com/Prakruthisb/AI-Powered-Virtual-Portfolio-Analyzer-with-RAG' },
     ],
