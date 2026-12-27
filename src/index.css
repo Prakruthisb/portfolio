@@ -809,14 +809,34 @@ a.plate:hover .window {
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--line);
   display: grid;
   place-items: center;
-  transition: background 0.25s, color 0.25s;
+  transition: transform 0.25s, background 0.25s;
 }
+
+.ico svg {
+  transition: transform 0.25s;
+}
+
 .ico:hover {
-  background: var(--ink);
-  color: var(--paper);
+  transform: translateY(-4px);
+}
+
+.ico:hover svg {
+  transform: scale(1.15);
+}
+
+.ico:nth-child(1) {
+  color: #EA4335;
+}
+
+.ico:nth-child(2) {
+  color: #0A66C2;
+}
+
+.ico:nth-child(3) {
+  color: #181717;
 }
 
 /* ==========================================================================
