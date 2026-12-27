@@ -162,7 +162,11 @@ export function Work() {
         <Pair
           project={voice}
           media={
-            <Plate tone="ink">
+            <Plate
+              tone="ink"
+              href={voice.links[0].href}
+              label="Open the BharatVaani live demo"
+            >
               <VoiceVisual />
             </Plate>
           }

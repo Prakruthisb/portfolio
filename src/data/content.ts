@@ -58,9 +58,9 @@ export const projects: Project[] = [
     tags: 'RAG · Finance',
     published: true,
     body:
-      'A virtual investment portfolio analyzer that grounds its insights in retrieved financial context instead of guessing. Published as [PAPER TITLE] in [JOURNAL / CONFERENCE, YEAR].',
+      'An AI-powered virtual portfolio analyzer combining financial analytics with RAG-based document retrieval. Published in International Journal for Multidisciplinary Research (IJFMR), Volume 8, Issue 6, 2026.',
     links: [
-      { label: 'Read the paper', href: '#', primary: true },
+      { label: 'Read Research Paper', href: 'papers/research_paper.pdf', primary: true },
       { label: 'View code', href: 'https://github.com/Prakruthisb/AI-Powered-Virtual-Portfolio-Analyzer-with-RAG' },
     ],
   },
