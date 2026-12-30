@@ -2,6 +2,8 @@
 
 Personal portfolio for AI/ML and data science work. Built with **React 19 + TypeScript + Vite**, animated with **GSAP (ScrollTrigger)** and smooth-scrolled with **Lenis**.
 
+🔗 **Live site:** [prakruthisb.github.io/prakruthi_sb](https://prakruthisb.github.io/prakruthi_sb/)
+
 ## Run it locally
 
 You need [Node.js](https://nodejs.org) 20 or newer.
@@ -47,8 +49,6 @@ The build uses relative paths (`base: './'` in `vite.config.ts`), so it works at
 | "How I work" text | `src/components/HowIWork.tsx` |
 | Colours, fonts, spacing | top of `src/index.css` |
 | Images (WebP) | `src/assets/img/` |
-
-**Still to fill in:** the published paper's title, venue and link. Search for `[PAPER TITLE]` and the `Read the paper` link (`href: '#'`) in `src/data/content.ts`.
 
 ## How the motion works
 
