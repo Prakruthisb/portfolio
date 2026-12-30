@@ -70,6 +70,19 @@ export function useSiteAnimations(scope: RefObject<HTMLElement | null>) {
           }
         })
 
+        // ---------- Experience bullets slide in one by one ----------
+        const list = q('.experience__list')[0]
+        if (list) {
+          gsap.from(list.querySelectorAll('li'), {
+            x: -40,
+            opacity: 0,
+            duration: 0.8,
+            ease: 'power3.out',
+            stagger: 0.18,
+            scrollTrigger: { trigger: list, start: 'top 85%', once: true },
+          })
+        }
+
         // ---------- Number counters ----------
         q('[data-count]').forEach((el) => {
           const to = Number(el.dataset.count)
@@ -200,7 +213,30 @@ export function useSiteAnimations(scope: RefObject<HTMLElement | null>) {
             el.removeEventListener('pointerleave', leave)
           }
         })
-        return () => cleanups.forEach((c) => c())
+        // Project images tilt towards the mouse.
+        const plates = gsap.utils.toArray<HTMLElement>('[data-plate]', scope.current)
+        const tiltCleanups = plates.map((el) => {
+          gsap.set(el, { transformPerspective: 900 })
+          const rx = gsap.quickTo(el, 'rotationX', { duration: 0.5, ease: 'power3' })
+          const ry = gsap.quickTo(el, 'rotationY', { duration: 0.5, ease: 'power3' })
+          const move = (e: PointerEvent) => {
+            const r = el.getBoundingClientRect()
+            ry(((e.clientX - r.left) / r.width - 0.5) * 8)
+            rx(((e.clientY - r.top) / r.height - 0.5) * -8)
+          }
+          const leave = () => {
+            rx(0)
+            ry(0)
+          }
+          el.addEventListener('pointermove', move)
+          el.addEventListener('pointerleave', leave)
+          return () => {
+            el.removeEventListener('pointermove', move)
+            el.removeEventListener('pointerleave', leave)
+          }
+        })
+
+        return () => [...cleanups, ...tiltCleanups].forEach((c) => c())
       })
     },
     { scope },

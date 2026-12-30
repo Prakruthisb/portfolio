@@ -1,5 +1,6 @@
 import { links } from '../data/content'
 import { GitHubIcon, LinkedInIcon, MailIcon } from './Icons'
+import { Words } from './Words'
 
 const quote = "I start with the data, not the model. Most of what makes a system good is decided before training: what's in the dataset, what's missing, and"
 const quoteEnd = 'what a wrong answer costs.'
@@ -7,7 +8,12 @@ const quoteEnd = 'what a wrong answer costs.'
 export function HowIWork() {
   return (
     <section id="how" className="how wrap">
-      <span className="how__label mono muted">How I work</span>
+      <h2 className="display how__title" data-split aria-label="How I work">
+        <Words text="How I" />{' '}
+        <em className="accent">
+          <Words text="work" />
+        </em>
+      </h2>
       <div className="how__body">
         <p className="how__quote" data-scrub-words aria-label={`${quote} ${quoteEnd}`}>
           {quote.split(' ').map((w, i) => (
