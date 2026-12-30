@@ -26,7 +26,7 @@ export const projects: Project[] = [
     index: '01',
     title: 'DocTalk',
     tags: 'GenAI · RAG · Multilingual NLP · 2026',
-    lead: 'Ask a document a question in Kannada, get the answer back in Kannada.',
+    lead: 'Multilingual Document Intelligence with RAG.',
     body:
       'A multilingual RAG application that lets users query documents and receive answers in 8 Indian languages with source references.',
     stack: 'LangChain · FAISS · LLaMA 3.1 via Groq · Sarvam AI · Docker · HF Spaces',

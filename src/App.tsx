@@ -10,6 +10,7 @@ import { Stats } from './components/Stats'
 import { Work } from './components/Work'
 import { useSiteAnimations } from './hooks/useSiteAnimations'
 import { useSmoothScroll } from './hooks/useSmoothScroll'
+import { Experience } from './components/Experience'
 
 export default function App() {
   const root = useRef<HTMLDivElement>(null)
@@ -27,6 +28,7 @@ export default function App() {
         <Hero />
         <Marquee />
         <Stats />
+        <Experience />
         <Work />
         <Recognition />
         <HowIWork />

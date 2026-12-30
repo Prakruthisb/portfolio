@@ -8,6 +8,7 @@ export function Nav() {
         <span className="nav__role mono">AI/ML Engineer · Data Scientist</span>
         <nav className="nav__links mono" aria-label="Sections">
           <a className="ul" href="#work">Work</a>
+          <a className="ul" href="#experience">Experience</a>
           <a className="ul" href="#recognition">Recognition</a>
           <a className="ul" href="#how">Say hello</a>
         </nav>
