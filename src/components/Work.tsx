@@ -154,7 +154,7 @@ export function Work() {
         <Pair
           project={portfolio}
           media={
-            <Plate>
+            <Plate href={portfolio.links[0].href} label="Open Portfolio Analyzer live demo">
               <PortfolioVisual />
             </Plate>
           }

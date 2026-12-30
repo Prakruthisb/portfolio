@@ -27,9 +27,9 @@ export function Hero() {
 
       <div className="hero__about" data-hero-fade>
         <p className="hero__intro">
-          I'm a final-year Computer Science student in Bengaluru working on applied ML, LLM systems and data science. I build
-          retrieval pipelines that answer in eight Indian languages, fraud detection systems that learn from 6.3 million
-          transactions, and the APIs and dashboards that put them in front of real users.
+          I'm a Computer Science student building practical ML,
+          GenAI and LLM applications, from intelligent APIs to
+          multilingual RAG systems.
         </p>
         <dl className="facts">
           <div>

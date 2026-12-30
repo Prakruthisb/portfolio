@@ -25,10 +25,14 @@ export function HowIWork() {
         </p>
 
         <div className="how__paras">
-          <p data-reveal>On the fraud detection project, that meant choosing recall over precision, because a missed fraud hurts more than a false alert.</p>
-          <p data-reveal>I like things that ship. A model nobody can open is just a notebook, so I deploy it and write the README so the next person can run it.</p>
-          <p data-reveal>I want to know why a model decided something, which is why my work shows SHAP values, source pages and plain-English summaries.</p>
-          <p data-reveal>And I build for people who are usually left out, which is why so much of my work speaks Kannada, Hindi, Tamil and five more languages.</p>
+          <p data-reveal>
+            I focus on building reliable, explainable ML systems
+            that solve practical problems.
+          </p>
+          <p data-reveal>
+            From data pipelines to deployment, I enjoy turning
+            ideas into applications people can actually use.
+          </p>
         </div>
 
         <div className="hello">
